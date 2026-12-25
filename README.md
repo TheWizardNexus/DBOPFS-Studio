@@ -26,7 +26,8 @@ records receive first-class navigation and editing tools.
 [Open the product site](https://thewizardnexus.github.io/DBOPFS-Studio/) ·
 [Install an unpacked build](https://thewizardnexus.github.io/DBOPFS-Studio/install.html) ·
 [Review the architecture](https://thewizardnexus.github.io/DBOPFS-Studio/architecture.html) ·
-[Read the privacy policy](https://thewizardnexus.github.io/DBOPFS-Studio/privacy.html)
+[Read the privacy policy](https://thewizardnexus.github.io/DBOPFS-Studio/privacy.html) ·
+[The Wizard Nexus](https://thewizardnexus.com/technology.html)
 
 ## Promo video
 
@@ -148,6 +149,16 @@ DBOPFS Studio is designed to process site storage locally in the browser. Read
 [PRIVACY.md](PRIVACY.md) before use and report security issues according to
 [SECURITY.md](SECURITY.md). Do not post credentials, personal data, private
 files, or exploit details in a public issue.
+
+## The Wizard Nexus ecosystem
+
+DBOPFS Studio is built by **[The Wizard Nexus](https://thewizardnexus.com/)** (*Where WiZdom Meets Innovation*) as the companion developer and inspection workspace for [DBOPFS](https://thewizardnexus.github.io/DBOPFS/):
+
+- **Technology & Tools Catalog:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html)
+- **DBOPFS Runtime:** [thewizardnexus.github.io/DBOPFS/](https://thewizardnexus.github.io/DBOPFS/) · [GitHub](https://github.com/TheWizardNexus/DBOPFS)
+- **ARCANE OS & Arcane OS SDK:** [ARCANE OS](https://thewizardnexus.github.io/ARCANE-OS/) · [Arcane OS SDK](https://thewizardnexus.github.io/arcane-os-sdk/)
+- **Local-first TWiN Applications:** [Redress](https://redress.thewizardnexus.com/) · [Sentinel](https://sentinel.thewizardnexus.com/) · [PreCrisis](https://precrisis.ai/)
+- **Roshi's Local MCP Suite:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html) — 31+ local-first Model Context Protocol servers
 
 ## License
 
