@@ -60,8 +60,8 @@ unavailable.
 
 ## Public URLs
 
-- Product and support: <https://thewizardnexus.github.io/DBOPFS-Studio/>
-- Privacy policy: <https://thewizardnexus.github.io/DBOPFS-Studio/privacy.html>
+- Product and support: <https://dbopfs-studio.thewizardnexus.com/>
+- Privacy policy: <https://dbopfs-studio.thewizardnexus.com/privacy.html>
 - Source: <https://github.com/TheWizardNexus/DBOPFS-Studio>
 - Security policy: <https://github.com/TheWizardNexus/DBOPFS-Studio/blob/main/SECURITY.md>
 

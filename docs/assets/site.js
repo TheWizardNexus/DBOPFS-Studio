@@ -16,10 +16,14 @@ function installNavigation() {
         return;
     }
 
+    const header = document.querySelector('.site-header');
     const close = () => {
         button.setAttribute('aria-expanded', 'false');
         navigation.dataset.open = 'false';
     };
+
+    document.documentElement.dataset.navReady = 'true';
+    close();
 
     button.addEventListener('click', () => {
         const open = button.getAttribute('aria-expanded') !== 'true';
@@ -33,8 +37,21 @@ function installNavigation() {
         }
     });
 
+    document.addEventListener('click', (event) => {
+        if (header && !header.contains(event.target)) {
+            close();
+        }
+    });
+
     document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
+            close();
+        }
+    });
+
+    const desktop = window.matchMedia('(min-width: 58.01rem)');
+    desktop.addEventListener?.('change', (event) => {
+        if (event.matches) {
             close();
         }
     });
@@ -115,10 +132,24 @@ function installPageSections() {
         }
         if (section) section.append(node);
     }
+    const heading = selector.querySelector('strong');
+    const existingLinks = [...selector.querySelectorAll('a')];
+    const headerRow = document.createElement('div');
+    headerRow.className = 'section-selector__header';
+    if (heading) {
+        headerRow.append(heading);
+    }
     const all = document.createElement('a');
     all.href = '#all';
+    all.className = 'section-selector__all';
     all.textContent = 'See all';
-    selector.append(all);
+    headerRow.append(all);
+
+    const linksRow = document.createElement('div');
+    linksRow.className = 'section-selector__links';
+    linksRow.append(...existingLinks);
+
+    selector.replaceChildren(headerRow, linksRow);
     selector.classList.add('section-selector');
     document.body.classList.add('has-section-selector');
     article.before(selector);
@@ -274,3 +305,27 @@ function installHeroMotion() {
     stop();
 }
 installHeroMotion();
+
+function installBackToTop() {
+    const link = document.querySelector('.back-to-top');
+    if (!link) return;
+
+    const update = () => {
+        const scrolledPastHero = window.scrollY > 360;
+        const controls = document.querySelector('.hero-motion-controls');
+        let collidesWithHeroControls = false;
+        if (controls) {
+            const rect = controls.getBoundingClientRect();
+            const linkRect = link.getBoundingClientRect();
+            const overlapsY = rect.bottom > window.innerHeight - 80 && rect.top < window.innerHeight;
+            const overlapsX = rect.right > (linkRect.left || window.innerWidth - 180) - 16;
+            collidesWithHeroControls = overlapsY && overlapsX;
+        }
+        link.dataset.visible = scrolledPastHero && !collidesWithHeroControls ? 'true' : 'false';
+    };
+
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+}
+installBackToTop();

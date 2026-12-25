@@ -1,4 +1,4 @@
-[![DBOPFS Studio — a DBOPFS-powered workspace for Chromium browsers](assets/dbopfs-studio-readme-header.png)](https://thewizardnexus.github.io/DBOPFS-Studio/)
+[![DBOPFS Studio — a DBOPFS-powered workspace for Chromium browsers](assets/dbopfs-studio-readme-header.png)](https://dbopfs-studio.thewizardnexus.com/)
 
 # DBOPFS Studio
 
@@ -23,10 +23,10 @@ The extension treats the bundled [DBOPFS](https://github.com/TheWizardNexus/DBOP
 module as its primary data layer. DBOPFS application folders, tables, and
 records receive first-class navigation and editing tools.
 
-[Open the product site](https://thewizardnexus.github.io/DBOPFS-Studio/) ·
-[Install an unpacked build](https://thewizardnexus.github.io/DBOPFS-Studio/install.html) ·
-[Review the architecture](https://thewizardnexus.github.io/DBOPFS-Studio/architecture.html) ·
-[Read the privacy policy](https://thewizardnexus.github.io/DBOPFS-Studio/privacy.html) ·
+[Open the product site](https://dbopfs-studio.thewizardnexus.com/) ·
+[Install an unpacked build](https://dbopfs-studio.thewizardnexus.com/install.html) ·
+[Review the architecture](https://dbopfs-studio.thewizardnexus.com/architecture.html) ·
+[Read the privacy policy](https://dbopfs-studio.thewizardnexus.com/privacy.html) ·
 [The Wizard Nexus](https://thewizardnexus.com/technology.html)
 
 ## Promo video
@@ -83,7 +83,7 @@ commands, is planned work and is not exposed in the current Studio UI.
      Studio window for the inspected page.
 
 The extension is not yet represented as published in a browser extension store.
-See the [installation guide](https://thewizardnexus.github.io/DBOPFS-Studio/install.html)
+See the [installation guide](https://dbopfs-studio.thewizardnexus.com/install.html)
 for browser-specific notes and troubleshooting.
 
 ## Browser and origin boundaries
@@ -152,10 +152,10 @@ files, or exploit details in a public issue.
 
 ## The Wizard Nexus ecosystem
 
-DBOPFS Studio is built by **[The Wizard Nexus](https://thewizardnexus.com/)** (*Where WiZdom Meets Innovation*) as the companion developer and inspection workspace for [DBOPFS](https://thewizardnexus.github.io/DBOPFS/):
+DBOPFS Studio is built by **[The Wizard Nexus](https://thewizardnexus.com/)** (*Where WiZdom Meets Innovation*) as the companion developer and inspection workspace for [DBOPFS](https://dbopfs.thewizardnexus.com/):
 
 - **Technology & Tools Catalog:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html)
-- **DBOPFS Runtime:** [thewizardnexus.github.io/DBOPFS/](https://thewizardnexus.github.io/DBOPFS/) · [GitHub](https://github.com/TheWizardNexus/DBOPFS)
+- **DBOPFS Runtime:** [dbopfs.thewizardnexus.com](https://dbopfs.thewizardnexus.com/) · [GitHub](https://github.com/TheWizardNexus/DBOPFS)
 - **ARCANE OS & Arcane OS SDK:** [ARCANE OS](https://thewizardnexus.github.io/ARCANE-OS/) · [Arcane OS SDK](https://thewizardnexus.github.io/arcane-os-sdk/)
 - **Local-first TWiN Applications:** [Redress](https://redress.thewizardnexus.com/) · [Sentinel](https://sentinel.thewizardnexus.com/) · [PreCrisis](https://precrisis.ai/)
 - **Roshi's Local MCP Suite:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html) — 31+ local-first Model Context Protocol servers

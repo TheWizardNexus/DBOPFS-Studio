@@ -30,5 +30,5 @@ location, operating system, printer, and any synchronization software involved.
 
 Use separate domains or subdomains, browser profiles, and appropriate device
 controls when applications or users require stronger isolation. Review the
-[architecture guide](https://thewizardnexus.github.io/DBOPFS-Studio/architecture.html)
+[architecture guide](https://dbopfs-studio.thewizardnexus.com/architecture.html)
 for the complete trust model.
